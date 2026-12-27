@@ -1,0 +1,3 @@
+versao: 1.0.0
+sha256: 3e729246445d125a1dc3425ebf03d21d002af3f1fcfaa5a9f5964be6ee94a1dc
+tamanho: 20309167
